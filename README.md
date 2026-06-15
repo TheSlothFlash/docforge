@@ -14,7 +14,7 @@
 
 ### 🖥️ Desktop App
 
-Download the standalone `.exe` (Windows) / `.dmg` (macOS) / `.AppImage` (Linux) from [Releases](https://github.com/TheSlothFlash/docforge/releases). No browser, no command line — just launch and go.
+Download the standalone `.exe` installer (Windows) from [Releases](https://github.com/TheSlothFlash/docforge/releases). No browser, no command line — just launch and go.
 
 ### ✨ What It Does
 
@@ -42,7 +42,7 @@ Download your diagrams as **SVG**, **PNG**, **Markdown**, or a self-contained **
 - **Frontend**: Next.js 16 + React 19 + Tailwind CSS 4
 - **Visualization**: markmap (mind maps) · @xyflow/react + dagre (flowcharts) · react-chrono (timelines) · Swiper (cards)
 - **AI**: Anthropic Claude API
-- **Desktop**: Electron 42 (standalone `.exe` / `.dmg` / `.AppImage`)
+- **Desktop**: Electron 42 (standalone Windows `.exe` installer)
 - **Parsing**: mammoth (DOCX) · react-markdown + remark-gfm (Markdown rendering)
 
 ### 🚀 Quick Start
@@ -78,7 +78,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 ### 🖥️ 桌面软件
 
-从 [Releases](https://github.com/TheSlothFlash/docforge/releases) 下载独立的 `.exe`（Windows）/ `.dmg`（macOS）/ `.AppImage`（Linux）。无需浏览器、无需命令行——打开即用。
+从 [Releases](https://github.com/TheSlothFlash/docforge/releases) 下载 Windows 安装包（`.exe`）。无需浏览器、无需命令行——打开即用。
 
 ### ✨ 功能
 
@@ -106,7 +106,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 - **前端**：Next.js 16 + React 19 + Tailwind CSS 4
 - **可视化**：markmap（思维导图）· @xyflow/react + dagre（流程图）· react-chrono（时间线）· Swiper（卡片）
 - **AI**：Anthropic Claude API
-- **桌面端**：Electron 42（独立 `.exe` / `.dmg` / `.AppImage`）
+- **桌面端**：Electron 42（独立 Windows `.exe` 安装包）
 - **解析**：mammoth（DOCX）· react-markdown + remark-gfm（Markdown 渲染）
 
 ### 🚀 快速开始
