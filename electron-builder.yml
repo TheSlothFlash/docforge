@@ -1,0 +1,41 @@
+appId: com.docforge.app
+productName: DocForge
+copyright: Copyright © 2024 DocForge
+
+directories:
+  output: dist-electron
+  buildResources: public
+
+# Disable asar: Next.js needs filesystem write access to .next/cache/
+# and spawned processes (if any) cannot read from asar archives
+asar: false
+
+files:
+  - .next/**/*
+  - node_modules/**/*
+  - electron/**/*
+  - package.json
+  - public/**/*
+  - .env.local
+  - "!node_modules/.cache"
+  - "!**/*.map"
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: public/icon.png
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: DocForge
+
+mac:
+  target: dmg
+  icon: public/icon.png
+
+linux:
+  target: AppImage
+  icon: public/icon.png
